@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Um dia de caminho sem Jesus · Quarta em Família · IBLS</title>
+<meta name="description" content="Acompanhe o sermão Um dia de caminho sem Jesus (Lucas 2:41-52), digite as cinco palavras ditas no púlpito e responda em silêncio. Igreja Batista Lagoa Santa.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@700;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#021B38;--deep:#01122a;--ink:#F4EEE3;--soft:#c3d0de;--gold:#E9B446;--line:#2b5478;--card:#0a2a4d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,"Arial Black",sans-serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+.in{max-width:640px;margin:0 auto;padding-inline:20px}
+p{margin:0 0 14px}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:48px;border-radius:10px;border:0;padding:10px 20px;font-weight:700;cursor:pointer;background:var(--gold);color:#021B38}
+button.q{background:none;color:var(--soft);border:1px solid var(--line);font-weight:500}
+input[type=text],textarea{width:100%;background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{text-align:center;padding-top:22px}
+header img{width:190px;max-width:60%;height:auto;display:block;margin:0 auto 10px}
+h1{font-size:clamp(30px,8vw,44px)}
+header p{color:var(--soft);margin:8px 0 0}
+#road{display:block;width:100%;max-width:640px;height:auto;margin:14px auto 0}
+.mk circle{fill:#33506b;transition:fill .6s}
+.mk text{font:800 12px Montserrat,sans-serif;text-anchor:middle;fill:#021B38;opacity:0;transition:opacity .6s}
+.mk.on circle{fill:#E9B446}
+.mk.on text{opacity:1}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+.ref{color:var(--gold);font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+blockquote{margin:0 0 14px;padding-left:14px;border-left:3px solid var(--gold);color:var(--ink)}
+.qst{font-family:Montserrat,sans-serif;font-weight:700;font-size:19px;line-height:1.3;margin:6px 0 12px}
+label.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 0;min-height:44px}
+label.opt input{margin-top:5px;width:20px;height:20px;accent-color:#E9B446}
+#kf{margin:20px 0}
+#kf form{display:flex;gap:10px;flex-wrap:wrap}
+#kf input{flex:1 1 200px}
+#msg{color:var(--soft);margin-top:10px;min-height:24px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:15px}
+footer .in>div{display:flex;gap:10px;flex-wrap:wrap}
+dt{color:var(--gold);font-weight:700;margin-top:12px}
+dd{margin:2px 0 0}
+</style>
+</head>
+<body>
+<header class="in">
+<img src="logo.png" alt="IBLS Lagoa Santa" width="1330" height="544">
+<h1>Um dia de caminho sem Jesus</h1>
+<p>Lucas 2:41-52 · Quarta em Família · 30 de dezembro de 2026</p>
+</header>
+<svg id="road" viewBox="0 0 400 150" role="img" aria-label="Uma estrada com cinco marcos. Cada marco se acende quando uma palavra do sermão é aberta.">
+<path d="M10 118 C80 40 140 140 200 78 S330 20 392 60" fill="none" stroke="#1d4268" stroke-width="16" stroke-linecap="round"/>
+<path d="M10 118 C80 40 140 140 200 78 S330 20 392 60" fill="none" stroke="#2b5478" stroke-width="2" stroke-dasharray="6 8" stroke-linecap="round"/>
+<g id="marks"></g>
+</svg>
+<main class="in">
+<section id="kf">
+<div class="box">
+<p>Fique de olho no púlpito. Quando o pastor disser uma palavra, digite aqui para abrir a próxima parte. O que você escrever <strong>fica só neste aparelho</strong>.</p>
+<form id="f" autocomplete="off">
+<input type="text" id="w" aria-label="Palavra dita no púlpito" placeholder="Digite a palavra" enterkeyhint="go" autocapitalize="none">
+<button type="submit">Abrir</button>
+</form>
+<p id="msg" role="status"></p>
+</div>
+</section>
+
+<section id="caravana" hidden class="box">
+<div class="ref">1 · Caravana · Lucas 2:43-44</div>
+<blockquote>E, acabados os dias, regressando eles, ficou o menino Jesus em Jerusalém, e não o soube José, nem sua mãe. Pensando, porém, que ele estava na companhia, foram um dia de caminho.</blockquote>
+<p class="qst">Em que momento de 2026 a sua casa andou um dia inteiro sem olhar para Jesus?</p>
+<textarea id="a-caravana" aria-label="Sua resposta"></textarea>
+</section>
+
+<section id="parentes" hidden class="box">
+<div class="ref">2 · Parentes · Lucas 2:44-45</div>
+<blockquote>E procuravam-no entre os parentes e conhecidos. E, não o tendo achado, voltaram a Jerusalém, buscando-o.</blockquote>
+<p class="qst">Onde você tem procurado paz, resposta ou alívio, em vez de procurar em Jesus?</p>
+<textarea id="a-parentes" aria-label="Sua resposta"></textarea>
+</section>
+
+<section id="volta" hidden class="box">
+<div class="ref">3 · Volta · Lucas 2:45 e Tiago 4:8</div>
+<blockquote>E, não o tendo achado, voltaram a Jerusalém, buscando-o. Chegai-vos a Deus, e ele se chegará a vós.</blockquote>
+<p class="qst">Qual é o lugar onde você deixou Jesus? Oração, Palavra, perdão ou comunhão? E qual é o primeiro passo para voltar lá?</p>
+<textarea id="a-volta" aria-label="Sua resposta"></textarea>
+</section>
+
+<section id="pai" hidden class="box">
+<div class="ref">4 · Pai · Lucas 2:48-49 e 1 Pedro 5:7</div>
+<blockquote>Filho, por que fizeste assim para conosco? Eis que teu pai e eu, ansiosos, te procurávamos. E ele lhes disse: Por que é que me procuráveis? Não sabíeis que me convém tratar dos negócios de meu Pai?<br>Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.</blockquote>
+<p class="qst">Qual é o seu "por quê?" para Deus neste ano? A pergunta que ainda está de pé.</p>
+<textarea id="a-pai" aria-label="Sua resposta"></textarea>
+</section>
+
+<section id="casa" hidden class="box">
+<div class="ref">5 · Casa · Lucas 2:51-52 e Salmo 127:1</div>
+<blockquote>E desceu com eles, e foi para Nazaré, e era-lhes sujeito. E sua mãe guardava todas estas coisas no seu coração. E crescia Jesus em sabedoria, e em estatura, e em graça para com Deus e os homens.<br>Se o Senhor não edificar a casa, em vão trabalham os que a edificam.</blockquote>
+<p class="qst">Qual é o seu combinado para 2027? Um hábito simples e possível que a sua casa vai começar para ter Jesus no centro.</p>
+<textarea id="a-casa" aria-label="Seu combinado"></textarea>
+<p class="qst" style="margin-top:18px">Onde você está nesta noite com Jesus?</p>
+<label class="opt"><input type="radio" name="c" value="Quero entregar a minha vida a Jesus"> Quero entregar a minha vida a Jesus</label>
+<label class="opt"><input type="radio" name="c" value="Quero voltar para Jesus"> Quero voltar para Jesus</label>
+<label class="opt"><input type="radio" name="c" value="Sigo firme com Jesus"> Sigo firme com Jesus</label>
+</section>
+
+<section id="end" hidden class="box">
+<h2 style="font-size:26px;margin-bottom:10px">As cinco marcas estão acesas</h2>
+<p id="endmsg">Você atravessou o sermão inteiro. Agora guarde o celular. O resto é entre você, a sua família e Deus.</p>
+<p id="call" hidden><strong>Você marcou que quer entregar a vida a Jesus ou voltar para ele.</strong> Levante a mão no apelo, ou procure um pastor ou conselheiro ao final do culto. Vamos orar com você.</p>
+<h3 style="font-size:19px;margin:18px 0 6px">As minhas respostas</h3>
+<dl id="sum"></dl>
+<h3 style="font-size:19px;margin:18px 0 6px">Para fazer em casa esta noite</h3>
+<ol>
+<li>Celular na gaveta durante o jantar, de todo mundo, a começar pelos pais.</li>
+<li>Leiam juntos Lucas 2:41-52, em voz alta, cada um um versículo.</li>
+<li>Terminem com uma oração curta, de pé, de mãos dadas. Pode ser de uma frase só.</li>
+</ol>
+<button id="copy" type="button">Copiar minhas respostas</button>
+<p id="cm" role="status" style="margin-top:10px"></p>
+</section>
+</main>
+<footer><div class="in">
+<p>O que você escreve fica só neste aparelho. Ninguém da igreja recebe nem vê.</p>
+<div><button class="q" id="clr" type="button">Apagar minhas respostas</button><button class="q" id="yes" type="button" hidden>Sim, apagar tudo</button></div>
+<p style="margin-top:14px">IBLS Lagoa Santa · Av. Acadêmico Nilo Figueiredo, 3760 · Jardim Ipê · @igrejaibls</p>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),K='ibls-quarta-2026-12-30';
+const P=[['caravana','CARAVANA','Em que momento a minha casa andou sem Jesus'],['parentes','PARENTES','Onde eu tenho procurado paz'],['volta','VOLTA','O lugar onde eu deixei Jesus e meu primeiro passo'],['pai','PAI','O meu "por quê?" para Deus'],['casa','CASA','Meu combinado para 2027']];
+const pos=[[40,112],[118,74],[200,92],[290,52],[360,48]];
+$('marks').innerHTML=P.map(([id,w],i)=>{const[x,y]=pos[i];return `<g class="mk" data-k="${id}" transform="translate(${x} ${y})"><circle r="20"/><text y="4">${i+1}</text></g>`}).join('');
+let S={open:[],a:{},c:''};
+const fix=d=>({open:Array.isArray(d&&d.open)?d.open.filter(k=>P.some(p=>p[0]===k)):[],a:d&&d.a&&typeof d.a==='object'?d.a:{},c:typeof(d&&d.c)==='string'?d.c:''});
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+try{S=fix(JSON.parse(localStorage.getItem(K)))}catch(e){}
+const norm=s=>s.normalize('NFD').replace(/[^A-Za-z]/g,'').toLowerCase();
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function sum(){
+ const rows=P.flatMap(([id,,t])=>{const v=(id==='casa'?[S.a.casa||'',S.c].filter(Boolean).join(' · '):(S.a[id]||'')).trim();const a=document.createElement('dt'),b=document.createElement('dd');a.textContent=t;b.textContent=v||'Ainda em branco';return[a,b]});
+ $('sum').replaceChildren(...rows);
+ $('call').hidden=!/^Quero/.test(S.c);
+}
+function draw(){
+ for(const[id]of P){const o=S.open.includes(id);$(id).hidden=!o;document.querySelector(`[data-k=${id}]`).classList.toggle('on',o);if($('a-'+id).value!==(S.a[id]||''))$('a-'+id).value=S.a[id]||''}
+ document.querySelectorAll('[name=c]').forEach(r=>r.checked=r.value===S.c);
+ const all=S.open.length===P.length;$('end').hidden=!all;$('kf').hidden=all;sum();
+}
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();const v=norm($('w').value),m=P.find(p=>norm(p[1])===v);
+ if(!v)return;
+ if(!m){$('msg').textContent='Essa palavra não é uma das cinco. Escute o pastor e tente de novo.';return}
+ if(!S.open.includes(m[0]))S.open.push(m[0]);
+ $('w').value='';$('msg').textContent='Aberta: '+m[1]+'. Descendo para a pergunta.';
+ save();draw();$(m[0]).scrollIntoView({behavior:calm?'auto':'smooth'});
+});
+P.forEach(([id])=>$('a-'+id).addEventListener('input',e=>{S.a[id]=e.target.value;save();sum()}));
+document.querySelectorAll('[name=c]').forEach(r=>r.addEventListener('change',e=>{S.c=e.target.value;save();sum()}));
+$('copy').addEventListener('click',async()=>{
+ const t='Um dia de caminho sem Jesus · IBLS · 30/12/2026\n\n'+P.map(([id,,q])=>{const v=(id==='casa'?[S.a.casa||'',S.c].filter(Boolean).join(' · '):(S.a[id]||'')).trim();return q+':\n'+(v||'(em branco)')}).join('\n\n');
+ try{await navigator.clipboard.writeText(t);$('cm').textContent='Copiado. Agora é só colar onde quiser guardar.'}catch(e){$('cm').textContent='Não consegui copiar. Segure o texto acima e use Copiar.'}
+});
+$('clr').addEventListener('click',()=>{$('clr').hidden=true;$('yes').hidden=false});
+$('yes').addEventListener('click',()=>{S={open:[],a:{},c:''};try{localStorage.removeItem(K)}catch(e){}$('yes').hidden=true;$('clr').hidden=false;$('msg').textContent='';draw();window.scrollTo(0,0)});
+draw();
+}
+</script>
+</body>
+</html>
